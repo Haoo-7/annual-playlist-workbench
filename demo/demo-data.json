@@ -1,0 +1,320 @@
+{
+  "generated_at": "2026-12-18T16:30:00+08:00",
+  "generated_label": "2026-12-18 16:30",
+  "refresh_command": "python scripts/build.py",
+  "actions_enabled": false,
+  "demo_mode": true,
+  "orders": [
+    {
+      "year": "2026",
+      "brand": "拾音",
+      "author": "演示用户",
+      "count": 12,
+      "lyrics": 12,
+      "notes": 10,
+      "warning_count": 0,
+      "report_note": "虚构样单 · 默认四列全曲画册",
+      "tracks": [
+        {
+          "index": 1,
+          "title": "起点站",
+          "artist": "远岸小组",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 2,
+          "title": "风带着信",
+          "artist": "林屿与秋",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 3,
+          "title": "慢车窗",
+          "artist": "南巷电台",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 4,
+          "title": "十七点零五分",
+          "artist": "小河剧场",
+          "lyrics": true,
+          "notes": false
+        },
+        {
+          "index": 5,
+          "title": "春天的尾声",
+          "artist": "远岸小组",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 6,
+          "title": "绕城一圈",
+          "artist": "林屿与秋",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 7,
+          "title": "没寄出的明信片 (Live)",
+          "artist": "南巷电台",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 8,
+          "title": "沿海公路",
+          "artist": "小河剧场",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 9,
+          "title": "你听见了吗",
+          "artist": "远岸小组",
+          "lyrics": true,
+          "notes": false
+        },
+        {
+          "index": 10,
+          "title": "窗外起雾",
+          "artist": "林屿与秋",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 11,
+          "title": "回程的雨",
+          "artist": "南巷电台",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 12,
+          "title": "灯亮以前",
+          "artist": "小河剧场",
+          "lyrics": true,
+          "notes": true
+        }
+      ],
+      "id": "DEMO-2026-01",
+      "version": "v001",
+      "layout": "full-gallery",
+      "layout_label": "全曲总览",
+      "status": "待确认",
+      "status_kind": "pending",
+      "status_text": "v001 待确认（内置演示）",
+      "created": "12-18 09:20",
+      "updated": "12-18 10:05",
+      "sort": "2026-12-18T10:05:00+08:00",
+      "folder": "demo/orders/DEMO-2026-01",
+      "steps": [
+        {
+          "label": "建单",
+          "done": true
+        },
+        {
+          "label": "校样",
+          "done": true
+        },
+        {
+          "label": "确认",
+          "done": false
+        },
+        {
+          "label": "打包",
+          "done": false
+        }
+      ],
+      "paths": {
+        "preview": {
+          "path": "demo/assets/gallery-preview.webp",
+          "href": "demo/assets/gallery-preview.webp",
+          "meta": "WEBP · 1800 × 1856"
+        },
+        "tracklist": {
+          "path": "demo/assets/tracklist.webp",
+          "href": "demo/assets/tracklist.webp",
+          "meta": "WEBP · 900 × 900"
+        },
+        "editor": {
+          "path": "demo/assets/editor.html",
+          "href": "demo/assets/editor.html",
+          "meta": "HTML · 演示页"
+        }
+      },
+      "next": {
+        "title": "等待客户确认 v001",
+        "body": "先发预览与说明；确认后再登记批准并打包。",
+        "href": "demo/assets/editor.html",
+        "link_label": "打开当前校样"
+      },
+      "primary_action": {
+        "label": "打开编辑器",
+        "href": "demo/assets/editor.html",
+        "type": "file"
+      }
+    },
+    {
+      "year": "2026",
+      "brand": "Replay",
+      "author": "演示用户",
+      "count": 12,
+      "lyrics": 12,
+      "notes": 10,
+      "warning_count": 0,
+      "report_note": "虚构样单 · 九宫格兼容演示",
+      "tracks": [
+        {
+          "index": 1,
+          "title": "起点站",
+          "artist": "远岸小组",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 2,
+          "title": "风带着信",
+          "artist": "林屿与秋",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 3,
+          "title": "慢车窗",
+          "artist": "南巷电台",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 4,
+          "title": "十七点零五分",
+          "artist": "小河剧场",
+          "lyrics": true,
+          "notes": false
+        },
+        {
+          "index": 5,
+          "title": "春天的尾声",
+          "artist": "远岸小组",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 6,
+          "title": "绕城一圈",
+          "artist": "林屿与秋",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 7,
+          "title": "没寄出的明信片 (Live)",
+          "artist": "南巷电台",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 8,
+          "title": "沿海公路",
+          "artist": "小河剧场",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 9,
+          "title": "你听见了吗",
+          "artist": "远岸小组",
+          "lyrics": true,
+          "notes": false
+        },
+        {
+          "index": 10,
+          "title": "窗外起雾",
+          "artist": "林屿与秋",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 11,
+          "title": "回程的雨",
+          "artist": "南巷电台",
+          "lyrics": true,
+          "notes": true
+        },
+        {
+          "index": 12,
+          "title": "灯亮以前",
+          "artist": "小河剧场",
+          "lyrics": true,
+          "notes": true
+        }
+      ],
+      "id": "DEMO-2026-02",
+      "version": "v001",
+      "layout": "grid",
+      "layout_label": "九宫格",
+      "status": "已打包",
+      "status_kind": "packed",
+      "status_text": "v001 已打包（内置演示）",
+      "created": "12-17 14:10",
+      "updated": "2026-12-18 09:45",
+      "sort": "2026-12-18T09:45:00+08:00",
+      "folder": "demo/orders/DEMO-2026-02",
+      "steps": [
+        {
+          "label": "建单",
+          "done": true
+        },
+        {
+          "label": "校样",
+          "done": true
+        },
+        {
+          "label": "确认",
+          "done": true
+        },
+        {
+          "label": "打包",
+          "done": true
+        }
+      ],
+      "paths": {
+        "delivery": {
+          "path": "demo/assets/demo-delivery.zip",
+          "href": "demo/assets/demo-delivery.zip",
+          "meta": "演示 ZIP"
+        },
+        "preview": {
+          "path": "demo/assets/grid-preview.webp",
+          "href": "demo/assets/grid-preview.webp",
+          "meta": "WEBP · 1400 × 1400"
+        },
+        "editor": {
+          "path": "demo/assets/editor.html",
+          "href": "demo/assets/editor.html",
+          "meta": "HTML · 演示页"
+        },
+        "tracklist": {
+          "path": "demo/assets/tracklist.webp",
+          "href": "demo/assets/tracklist.webp",
+          "meta": "WEBP · 900 × 900"
+        }
+      },
+      "next": {
+        "title": "最终交付包已生成",
+        "body": "发送时只发最终 ZIP；打包与发送分开记录。",
+        "href": "demo/assets/demo-delivery.zip",
+        "link_label": "打开演示交付包"
+      },
+      "primary_action": {
+        "label": "最终交付包",
+        "href": "demo/assets/demo-delivery.zip",
+        "type": "file"
+      }
+    }
+  ]
+}
