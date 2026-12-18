@@ -2,21 +2,21 @@
 
 一套可直接嵌入其他网页的年度歌单订单工作台前端：查看订单状态、筛选与搜索、预览成图、展开曲目、打开文件，并适配桌面与手机。
 
-- 仓库：<https://github.com/Haoo-7/annual-playlist-workbench>（建议保持 Private）
-- 内置演示页：打开仓库根目录的 `index.html`
+- 仓库：<https://github.com/Haoo-7/annual-playlist-workbench>
+- 在线演示：<https://haoo-7.github.io/annual-playlist-workbench/>
 - 演示数据全部为虚构样单，图片也是仓库内的演示素材。
 
 ## 最快接入：iframe
 
 ```html
 <iframe
-  src="/path/to/annual-playlist-workbench/index.html"
+  src="https://haoo-7.github.io/annual-playlist-workbench/"
   title="年度歌单工作台"
   style="width:100%;height:900px;border:0"
 ></iframe>
 ```
 
-完整示例见 [`embed-example.html`](embed-example.html)。如果目标站点是同一仓库，也可以把 `index.html` 放到自己的静态目录，或直接复制页面结构与样式。私有仓库没有可供外部直接嵌入的 GitHub Pages 地址；请把静态文件部署到你自己的受控站点，或通过私有仓库的子模块/构建流程引入。
+完整示例见 [`embed-example.html`](embed-example.html)。如果目标站点是同一仓库，也可以把 `index.html` 放到自己的静态目录，或直接复制页面结构与样式。
 
 ## 源码结构
 
@@ -68,6 +68,4 @@ python scripts/build.py
 
 ## 部署与权限
 
-仓库根目录的 `index.html` 可由任意受控静态服务器托管。GitHub Pages 即使发布，对访问者也只是只读展示，不能修改仓库；它真正需要注意的是页面和源码是否允许被查看。
-
-当前建议仓库保持 Private，不启用公开 GitHub Pages。需要嵌入另一网页时，可由同一组织的私有仓库通过子模块/构建步骤引用，或只把需要的静态文件部署到已有登录保护的网站目录。若以后明确要公开演示，再单独启用 Pages；届时任何知道地址的人都能查看页面与仓库源码，但仍不能提交修改。
+仓库根目录的 `index.html` 由 `main` 分支的 GitHub Pages 发布。公开后任何知道地址的人都能查看页面与源码，但只有仓库所有者或被邀请的协作者能够提交修改；访问者不能改动仓库。
